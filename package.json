@@ -7,6 +7,9 @@
     "@google/generative-ai": "^0.x.x",
     "dotenv": "^16.x.x",
     "express": "^4.x.x",
-    "multer": "^1.x.x"
+    "groq-sdk": "^1.6.0",
+    "multer": "^1.x.x",
+    "sharp": "^0.35.6",
+    "tesseract.js": "^7.0.0"
   }
 }
